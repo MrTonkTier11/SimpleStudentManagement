@@ -1,0 +1,22 @@
+# Local secrets
+.env
+
+# Build output
+build/
+target/
+out/
+bin/
+
+# Downloaded dependencies
+lib/
+
+# IDE metadata
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# OS files
+Thumbs.db
+.DS_Store
